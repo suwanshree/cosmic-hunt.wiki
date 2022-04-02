@@ -11,8 +11,8 @@ Cosmic Hunt, is a Product Hunt clone in space! This is a website for users to po
 * Logged in users can Upvote a Product.
 * Logged in users can remove their Upvote for a Product.
 ## 4. Tags
-* Products have Tags.
-* Products can be viewed grouped by tags.
+* Logged in users can add Tags on their own Products.
+* Logged in users can delete added Tags on their own Products.
 ## 5. Production README
 * Brief explanation of what the app is and does.
 * How to start development environment.
@@ -22,5 +22,5 @@ Cosmic Hunt, is a Product Hunt clone in space! This is a website for users to po
 * Discussion of two features that show off the developer's technical abilities.
 * Discussion of both challenges faced and the how the resolution was reached.
 ## Bonus Features
-* Users can browse Collections.
-* Users can search for specific Products.
+* Users can browse products grouped by different Collections.
+* Users can search for a specific Product.
