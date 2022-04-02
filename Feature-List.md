@@ -5,8 +5,8 @@ Cosmic Hunt, is a Product Hunt clone in space! This is a website for users to po
 * Logged in users can post Products.
 * Logged in users can edit/update and delete their own Products.
 ## 2. Product Discussion
-* Logged in users can post Comments on Products.
-* Logged in users can edit/update and delete their own Comments.
+* Logged in users can post Reviews on Products.
+* Logged in users can edit/update and delete their own Reviews.
 ## 3. Upvotes
 * Logged in users can Upvote a Product.
 * Logged in users can remove their Upvote for a Product.
