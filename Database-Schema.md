@@ -36,3 +36,29 @@
 
 * `userId` references `Users` table
 * `productId` references `Products` table
+
+## `Upvotes`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| userId      | integer   | not null, foreign key |
+| productId      | integer   | not null, foreign key |
+| upVoted      | boolean    | not null              |
+| created_at  | datetime  | not null              |
+| updated-at  | datetime  | not null              |
+
+* `userId` references `Users` table
+* `productId` references `Products` table
+
+## `Tags`
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| userId      | integer   | not null, foreign key |
+| productId      | integer   | not null, foreign key |
+| tag      | string    | not null              |
+| created_at  | datetime  | not null              |
+| updated-at  | datetime  | not null              |
+
+* `userId` references `Users` table
+* `productId` references `Products` table
