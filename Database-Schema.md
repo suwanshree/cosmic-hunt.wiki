@@ -1,3 +1,5 @@
+![solarHuntDB](https://user-images.githubusercontent.com/67022520/161593723-f42eff8b-1500-4d32-92d4-c8e684cc103d.png)
+
 ## `Users`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -62,3 +64,5 @@
 
 * `userId` references `Users` table
 * `productId` references `Products` table
+
+
